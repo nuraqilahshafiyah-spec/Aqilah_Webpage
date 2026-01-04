@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FAVOURITES</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #d9c2d1;
+        color: white;
+        padding: 40px 20px;
+    }
+
+    h1 {
+        text-align: center;
+        font-family: "Segoe Script", cursive;
+        font-size: 46px;
+        margin-bottom: 50px;
+            
+    }
+
+    h2 {
+        font-size: 32px;
+        margin-bottom: 20px;
+        font-family: "Segoe Serif", cursive;
+        color:#391326;
+
+    }
+
+    section {
+        max-width: 1200px;
+        margin: 0 auto 80px;
+    }
+
+    /* ================= SONGS ================= */
+    .songs-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+        gap: 25px;
+
+    }
+
+    .song-card {
+        background: #391326;
+        border-radius: 14px;
+        overflow: hidden;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        transition: 0.3s ease;
+    }
+
+    .song-card img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+    }
+
+    .song-info {
+        padding: 15px;
+    }
+
+    .song-info h4 {
+        margin: 0;
+        font-size: 16px;
+    }
+
+    .song-info p {
+        margin: 6px 0 0;
+        font-size: 13px;
+        opacity: 0.8;
+    }
+
+    .song-card:hover {
+        transform: translateY(-5px);
+    }
+
+
+    /* ================= PLACES ================= */
+    .places-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 22px;
+    }
+
+    .place-card {
+        position: relative;
+        overflow: hidden;
+        border-radius: 16px;
+        height: 260px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    .place-card img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: 0.4s ease;
+    }
+
+    .place-card:hover img {
+        transform: scale(1.08);
+    }
+
+    .place-text {
+        position: absolute;
+        bottom: 0;
+        width: 100%;
+        padding: 18px;
+        background: linear-gradient(to top, rgba(0,0,0,0.6), transparent);
+        color: white;
+    }
+
+    .place-text h4 {
+        margin: 0;
+        font-size: 18px;
+    }
+
+    .place-text p {
+        margin: 5px 0 0;
+        font-size: 13px;
+        opacity: 0.9;
+    }
+
+     /* ================= COMFORT CRAVINGS ================= */
+    .food-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+        gap: 30px;
+    }
+
+    .polaroid {
+        background: white;
+        padding: 10px 10px 20px;
+        box-shadow: 0 6px 14px rgba(0,0,0,0.18);
+        border-radius: 10px;
+        text-align: center;
+        transform: rotate(-2deg);
+        transition: 0.3s ease;
+        background-color: #391326;
+    }
+
+    .polaroid:nth-child(even) {
+        transform: rotate(2deg);
+    }
+
+    .polaroid img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        border-radius: 6px;
+    }
+
+    .polaroid p {
+        margin-top: 10px;
+        font-size: 14px;
+        font-family: "Segoe Script", cursive;
+    }
+
+    .polaroid:hover {
+        transform: rotate(0deg) scale(1.05);
+    }
+
+    .songs-grid,
+.food-grid,
+.places-grid {
+    justify-items: center;
+}
+a 
+        {
+            margin-top: 12px;
+        }
+
+        a:hover, a:active
+        {
+            color: purple;
+            background-color: #d9b3ff;
+        }
+
+        video 
+        {
+            margin-left: 120px;
+        }
+
+        .song-card audio {
+  width: 100%;         /* ikut lebar card */
+  height: 30px;        /* kecilkan tinggi */
+}
+footer 
+         {
+          text-align: center;
+          padding: 40px 0;
+          color: #391326;
+          font-size: 0.9rem;
+          margin-top: 20px;
+         }
+
+</style>
+</head>
+
+<body>
+
+    <script>
+        {
+            alert("Hi! \n These are my favourites all the time.\n Enjoy browsing my page.")
+        }
+    </script>
+
+    <a href="about_me.html" target="_blank" style="margin-left: 250px; color: white;
+            background-color:#391326;
+            text-decoration: none;
+            text-align: center;
+            padding: 15px;
+            display: inline-block;
+            border-radius: 20px; font-family: fantasy; letter-spacing: 1px; margin-left: 739px">ABOUT ME</a>
+    <a href="favourite.html" target="_blank" style="color: white;
+            background-color: #391326;
+            text-decoration: none;
+            text-align: center;
+            padding: 15px;
+            display: inline-block;
+            border-radius: 20px;font-family: fantasy; letter-spacing: 1px; margin-left: 40px;">FAVOURITES</a>
+    <a href="academic_achievements.html" target="_blank" style="margin-left: 250px; color: white;
+            background-color:#391326;
+            text-decoration: none;
+            text-align: center;
+            padding: 15px;
+            display: inline-block;
+            border-radius: 20px; font-family: fantasy; letter-spacing: 1px;margin-left: 40px">EDUCATION</a>
+    <a href="experiences.html" target="_blank" style="margin-left: 250px; color:white;
+            background-color: #391326;
+            text-decoration: none;
+            text-align: center;
+            padding: 15px;
+            display: inline-block;
+            border-radius: 20px; font-family: fantasy; letter-spacing: 1px;margin-left: 40px">EXPERIENCES</a>
+    <a href="loml.html" target="_blank" style="margin-left: 250px; color: white;
+            background-color:#391326;
+            text-decoration: none;
+            text-align: center;
+            padding: 15px;
+            display: inline-block;
+            border-radius: 20px; font-family: fantasy; letter-spacing: 1px;margin-left: 40px">GALLERY </a>
+<h1 style=" text align: center; display: inline-block; border-radius: 7px; color:#391326;  padding: 15px; margin-left: 80px; border-bottom: 8px dotted #6b2c6f;
+">Favourites</h1>
+
+
+<!-- SONGS -->
+<section>
+    <h2>🎼 Songs</h2>
+    <div class="songs-grid">
+        <div class="song-card">
+            <img src="image/bisaraha.jpg">
+            <div class="song-info">
+                <h4>Bi Saraha</h4>
+                <p>Aber Nehme</p>
+                 <audio controls>
+        <source src="audio/bisaraha.mp3" type="audio/mp3">
+            Your browser does not support audio element
+    </audio>
+            </div>
+        </div>
+
+        <div class="song-card">
+            <img src="image/listen.jpg">
+            <div class="song-info">
+                <h4>Listen</h4>
+                <p>Beyonce</p>
+                <audio controls>
+        <source src="audio/listen.mpeg" type="audio/mpeg">
+            Your browser does not support audio element
+    </audio>
+            </div>
+        </div>
+
+        <div class="song-card">
+            <img src="image/littlemix.jpg">
+            <div class="song-info">
+                <h4>Secret Love Song</h4>
+                <p>Little Mix</p>
+                 <audio controls>
+        <source src="audio/secret.mp3" type="audio/mp3">
+            Your browser does not support audio element
+    </audio>
+            </div>
+        </div>
+
+        <div class="song-card">
+            <img src="image/sherine.jpg">
+            <div class="song-info">
+                <h4>Sabri Aleel</h4>
+                <p>Sherine</p>
+                 <audio controls>
+        <source src="audio/sabry.mpeg" type="audio/mpeg">
+            Your browser does not support audio element
+    </audio>
+            </div>
+        </div>
+
+            <div class="song-card">
+            <img src="image/gabriela.jpg">
+            <div class="song-info">
+                <h4>Gabriela</h4>
+                <p>Katseye</p>
+                 <audio controls>
+        <source src="audio/gabriela.mpeg" type="audio/mpeg">
+            Your browser does not support audio element
+    </audio>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+
+<!-- PLACES -->
+<section>
+    <h2>🌍 Places</h2>
+    <div class="places-grid">
+        <div class="place-card">
+            <img src="image/redang.jpg">
+            <div class="place-text">
+                <h4>Redang Island</h4>
+                <p>Terengganu</p>
+            </div>
+        </div>
+
+        <div class="place-card">
+            <img src="image/genting.jpeg">
+            <div class="place-text">
+                <h4>Genting Highlands</h4>
+                <p>Pahang</p>
+            </div>
+        </div>
+
+        <div class="place-card">
+            <img src="image/perak.jpg">
+            <div class="place-text">
+                <h4>Lost World of Tambun</h4>
+                <p>Perak</p>
+            </div>
+        </div>
+
+         <div class="place-card">
+            <img src="image/sunway.jpg">
+            <div class="place-text">
+                <h4>Sunway Lagoon</h4>
+                <p>Selangor</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- COMFORT CRAVINGS -->
+<section>
+    <h2>🍰 Comfort Cravings</h2>
+    <div class="food-grid">
+        <div class="polaroid">
+            <img src="image/cts.jpg">
+            <p>Chicken Tenders</p>
+        </div>
+
+        <div class="polaroid">
+            <img src="image/suhies.jpg">
+            <p>Sushies</p>
+        </div>
+
+        <div class="polaroid">
+            <img src="image/cookies.jpg">
+            <p>Cookies</p>
+        </div>
+
+          <div class="polaroid">
+            <img src="image/nasi goyeng.jpg">
+            <p>Nasi Goreng Kampung</p>
+        </div>
+
+        <div class="food-grid">
+        <div class="polaroid">
+            <img src="image/sobeli.jpg">
+            <p>Brownies</p>
+        </div>
+
+
+    </div>
+</section>
+ 
+    <section>
+    <h2>✨ Fav Chill Spot</h2>
+    <div class="places-grid" style="padding-left: 20px;">
+        <div class="place-card" style="margin-top: 40px; width: 350px;">
+            <img src="image/wanpaku.jpg">
+            <div class="place-text">
+                <h4>Wanpaku Coffee</h4>
+                <p>Machang</p>
+            </div>
+        </div>
+
+        <video width="400" height="300" controls style="margin-left:20px">
+        <source src="video/wanpakuku.mp4" type="video/mp4">
+            Your browser does not support video element
+    </video>
+
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3969.646830192463!2d102.21253177474675!3d5.763857094218606!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31b685f63799afbf%3A0x687cf987e489daae!2sWanpaKu%20Coffee%20Machang!5e0!3m2!1sen!2smy!4v1765957013870!5m2!1sen!2smy" width="380" height="280" style="border:0; margin-left: 85px;padding-top: 30px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+   
+   <footer>
+    © 2025 Aqilah's Personal Webpage — Made with love
+  </footer>
+</section>
+</body>
+</html>
